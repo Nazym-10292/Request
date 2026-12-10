@@ -1,4 +1,7 @@
-# Books API
+# Books API - Mukhtarhan
+
+Автор проекта: Mukhtarhan.
+Исходное задание: [Anuarbek-Sultan/krosstage](https://github.com/Anuarbek-Sultan/krosstage).
 
 Простой REST API для управления списком книг. Приложение написано на FastAPI; данные хранятся в памяти и сбрасываются при перезапуске.
 
