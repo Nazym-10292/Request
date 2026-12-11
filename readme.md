@@ -1,7 +1,8 @@
-# Books API - Mukhtarhan
+# Books API - Назым
 
-Автор проекта: Mukhtarhan.
+Автор проекта: Назым. Профиль: [github.com/Nazym-10292](https://github.com/Nazym-10292).
 Исходное задание: [Anuarbek-Sultan/krosstage](https://github.com/Anuarbek-Sultan/krosstage).
+Исходный репозиторий задания: [Muhadev-dev/Request](https://github.com/Muhadev-dev/Request).
 
 Простой REST API для управления списком книг. Приложение написано на FastAPI; данные хранятся в памяти и сбрасываются при перезапуске.
 

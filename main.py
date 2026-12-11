@@ -41,7 +41,7 @@ books = [
     }
 ]
 
-app = FastAPI(title="Books API - Mukhtarhan")
+app = FastAPI(title="Books API - Назым")
 
 
 class Book(BaseModel):
